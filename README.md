@@ -1,124 +1,83 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img alt="Izan Rubio Cerezo — Full-Stack Web Developer, Barcelona, Spain" src="assets/header-light.svg">
-</picture>
+<p align="center">
+  <img src="assets/hero.svg" alt="Izan Rubio Cerezo — Full-Stack Web Developer, Barcelona, Spain" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=22&amp;duration=2800&amp;pause=900&amp;color=C4B5FD&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=48&amp;lines=Full-Stack+Web+Developer;Interfaces+with+a+pulse;Reliable+backend+systems;Barcelona,+Spain" alt="Full-Stack Web Developer. Interfaces with a pulse. Reliable backend systems. Barcelona, Spain." width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/terminal.svg" alt="Terminal profile for Izan Rubio Cerezo in Barcelona, Spain: Full-Stack Web Developer focused on modern web apps, UI engineering, and backend systems. Website izanrubio.info." width="100%">
+</p>
 
 ## About
 
-I build modern web applications, from the interface through to the systems behind it.
+I build modern web applications: sharp interfaces, and backend systems that hold up after launch.
 
-I want them clear in use and straightforward to change: the shape of a screen, the structure underneath, and the details that make the work feel finished.
+From Barcelona I work across the stack. TypeScript, React, and Next.js on the front. Laravel, NestJS, and Python on the server.
 
-## Stack & Tools
+<p align="center">
+  <img src="assets/divider.svg" alt="" width="100%">
+</p>
 
-### Frontend
+## Capabilities
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/dark/typescript.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack/light/typescript.svg">
-  <img alt="TypeScript" src="assets/stack/light/typescript.svg" height="30">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/dark/javascript.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack/light/javascript.svg">
-  <img alt="JavaScript" src="assets/stack/light/javascript.svg" height="30">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/dark/react.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack/light/react.svg">
-  <img alt="React" src="assets/stack/light/react.svg" height="30">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/dark/nextdotjs.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack/light/nextdotjs.svg">
-  <img alt="Next.js" src="assets/stack/light/nextdotjs.svg" height="30">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/dark/vuedotjs.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack/light/vuedotjs.svg">
-  <img alt="Vue" src="assets/stack/light/vuedotjs.svg" height="30">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/dark/astro.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack/light/astro.svg">
-  <img alt="Astro" src="assets/stack/light/astro.svg" height="30">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/dark/tailwindcss.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack/light/tailwindcss.svg">
-  <img alt="Tailwind CSS" src="assets/stack/light/tailwindcss.svg" height="30">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/dark/html5.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack/light/html5.svg">
-  <img alt="HTML5" src="assets/stack/light/html5.svg" height="30">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/dark/css3.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack/light/css3.svg">
-  <img alt="CSS3" src="assets/stack/light/css3.svg" height="30">
-</picture>
+<p align="center">
+  <img src="assets/bento.svg" alt="Frontend and UI. Backend and APIs. Cloud and tooling. Barcelona, open to build." width="100%">
+</p>
 
-### Backend
+## Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/dark/php.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack/light/php.svg">
-  <img alt="PHP" src="assets/stack/light/php.svg" height="30">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/dark/laravel.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack/light/laravel.svg">
-  <img alt="Laravel" src="assets/stack/light/laravel.svg" height="30">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/dark/nestjs.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack/light/nestjs.svg">
-  <img alt="NestJS" src="assets/stack/light/nestjs.svg" height="30">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/dark/python.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack/light/python.svg">
-  <img alt="Python" src="assets/stack/light/python.svg" height="30">
-</picture>
+<p align="center">
+    <img src="assets/stack/typescript.svg" alt="TypeScript" height="40">
+  <img src="assets/stack/javascript.svg" alt="JavaScript" height="40">
+  <img src="assets/stack/react.svg" alt="React" height="40">
+  <img src="assets/stack/nextdotjs.svg" alt="Next.js" height="40">
+  <img src="assets/stack/vuedotjs.svg" alt="Vue" height="40">
+  <img src="assets/stack/astro.svg" alt="Astro" height="40">
+  <img src="assets/stack/tailwindcss.svg" alt="Tailwind CSS" height="40">
+  <img src="assets/stack/html5.svg" alt="HTML5" height="40">
+  <img src="assets/stack/css3.svg" alt="CSS3" height="40">
+  <img src="assets/stack/php.svg" alt="PHP" height="40">
+  <img src="assets/stack/laravel.svg" alt="Laravel" height="40">
+  <img src="assets/stack/nestjs.svg" alt="NestJS" height="40">
+  <img src="assets/stack/python.svg" alt="Python" height="40">
+  <img src="assets/stack/docker.svg" alt="Docker" height="40">
+  <img src="assets/stack/aws.svg" alt="AWS" height="40">
+  <img src="assets/stack/git.svg" alt="Git" height="40">
+  <img src="assets/stack/npm.svg" alt="npm" height="40">
+  <img src="assets/stack/vscode.svg" alt="VS Code" height="40">
+  <img src="assets/stack/figma.svg" alt="Figma" height="40">
+</p>
 
-### Tools & Cloud
+<p align="center">
+  <img src="assets/divider.svg" alt="" width="100%">
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/dark/docker.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack/light/docker.svg">
-  <img alt="Docker" src="assets/stack/light/docker.svg" height="30">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/dark/amazonwebservices.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack/light/amazonwebservices.svg">
-  <img alt="AWS" src="assets/stack/light/amazonwebservices.svg" height="30">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/dark/git.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack/light/git.svg">
-  <img alt="Git" src="assets/stack/light/git.svg" height="30">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/dark/npm.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack/light/npm.svg">
-  <img alt="npm" src="assets/stack/light/npm.svg" height="30">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/dark/vscode.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack/light/vscode.svg">
-  <img alt="VS Code" src="assets/stack/light/vscode.svg" height="30">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/dark/figma.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack/light/figma.svg">
-  <img alt="Figma" src="assets/stack/light/figma.svg" height="30">
-</picture>
+## GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=izanrubio&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=07060d&amp;title_color=e9d5ff&amp;icon_color=22d3ee&amp;text_color=e7e5f5" alt="GitHub stats for izanrubio" height="170">
+  <img src="https://streak-stats.demolab.com/?user=izanrubio&amp;theme=tokyonight&amp;hide_border=true&amp;background=07060D&amp;ring=A78BFA&amp;fire=22D3EE&amp;currStreakNum=F5F3FF&amp;sideNums=C4B5FD&amp;currStreakLabel=A78BFA&amp;sideLabels=9CA3AF&amp;dates=9CA3AF" alt="GitHub contribution streak for izanrubio" height="170">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=izanrubio&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=07060d&amp;title_color=e9d5ff&amp;text_color=e7e5f5&amp;langs_count=6" alt="Most used languages on GitHub for izanrubio" height="165">
+</p>
+
+<p align="center">
+  <img src="assets/divider.svg" alt="" width="100%">
+</p>
 
 ## Connect
 
-<a href="https://izanrubio.info"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/connect/dark/portfolio.svg"><source media="(prefers-color-scheme: light)" srcset="assets/connect/light/portfolio.svg"><img alt="Portfolio" src="assets/connect/light/portfolio.svg" height="30"></picture></a>
-<a href="https://www.linkedin.com/in/izan-rubio-cerezo/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/connect/dark/linkedin.svg"><source media="(prefers-color-scheme: light)" srcset="assets/connect/light/linkedin.svg"><img alt="LinkedIn" src="assets/connect/light/linkedin.svg" height="30"></picture></a>
-<a href="mailto:izanrubiocerezo@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/connect/dark/email.svg"><source media="(prefers-color-scheme: light)" srcset="assets/connect/light/email.svg"><img alt="Email" src="assets/connect/light/email.svg" height="30"></picture></a>
-<a href="https://www.instagram.com/izaan.ruubiio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/connect/dark/instagram.svg"><source media="(prefers-color-scheme: light)" srcset="assets/connect/light/instagram.svg"><img alt="Instagram" src="assets/connect/light/instagram.svg" height="30"></picture></a>
+<p align="center">
+    <a href="https://izanrubio.info"><img src="assets/connect/portfolio.svg" alt="Portfolio" height="52"></a>
+  <a href="https://www.linkedin.com/in/izan-rubio-cerezo/"><img src="assets/connect/linkedin.svg" alt="LinkedIn" height="52"></a>
+  <a href="mailto:izanrubiocerezo@gmail.com"><img src="assets/connect/email.svg" alt="Email" height="52"></a>
+  <a href="https://www.instagram.com/izaan.ruubiio"><img src="assets/connect/instagram.svg" alt="Instagram" height="52"></a>
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" alt="Izan Rubio Cerezo, Barcelona" width="100%">
+</p>
